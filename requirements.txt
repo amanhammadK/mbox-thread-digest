@@ -1,2 +1,9 @@
-langchain\nlangchain-openai\npython-dotenv\nduckduckgo-search\nwikipedia\n
-pytest
+# Dependencies for Email Summarizer Agent
+# API
+openai>=1.0.0
+python-dotenv>=1.0.0
+httpx>=0.25.0
+
+# Testing
+pytest>=7.0.0
+pytest-mock>=3.10.0
